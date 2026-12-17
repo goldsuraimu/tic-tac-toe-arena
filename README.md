@@ -1,6 +1,8 @@
 
 # Tic Tac Toe Arena
 
+**線上遊玩：[Tic Tac Toe Arena](https://goldsuraimu.github.io/tic-tac-toe-arena/)**
+
 使用 Vue 3、TypeScript 和 Vite 開發的井字遊戲，玩家可以選擇不同難度，與電腦進行 3 × 3 棋盤對戰。
 
 ## 功能特色
